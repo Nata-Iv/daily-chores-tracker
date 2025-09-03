@@ -153,3 +153,7 @@ ul li:hover {
 .done {
   text-decoration: line-through;
 }
+
+.dragging {
+  opacity: 0.5;
+}
